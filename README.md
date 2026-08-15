@@ -1,4 +1,4 @@
-# test-a — Async payment-processing microservice
+# secunda-test — Async payment-processing microservice
 
 Test assessment: a REST API accepts payment requests, processes them
 **asynchronously** through an emulated payment gateway (2–5 s delay, ~90 %
