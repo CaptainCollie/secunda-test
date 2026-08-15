@@ -1,0 +1,51 @@
+[project]
+name = "test-a"
+version = "0.1.0"
+description = "Async payment-processing microservice (test assessment)"
+readme = "README.md"
+authors = [
+    { name = "Artur", email = "shadaraevd@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "alembic",
+    "asyncpg",
+    "fastapi",
+    "faststream[rabbit]",
+    "httpx",
+    "pydantic-settings",
+    "sqlalchemy[asyncio]",
+    "uvicorn[standard]",
+]
+
+[project.scripts]
+test-a = "test_a:main"
+test-a-consumer = "test_a.infrastructure.messaging.consumer:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "ruff",
+    "ty",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B", "SIM", "C4"]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends", "fastapi.Header", "fastapi.Query", "fastapi.Body"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+

@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+.mypy_cache/
+
+# Local configuration
+.env
+
+# Tool-specific, not part of the deliverable
+AGENTS.md
