@@ -20,3 +20,10 @@ wheels/
 
 # Tool-specific, not part of the deliverable
 AGENTS.md
+
+# Assessment materials and agent docs, kept local only
+test-assesment.pdf
+test-assessment.txt
+docs/IMPLEMENTATION.md
+docs/ARCHITECTURE.md
+docs/CHECKLIST.md

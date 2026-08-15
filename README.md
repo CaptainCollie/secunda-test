@@ -192,5 +192,6 @@ src/test_a/
 tests/              pytest suite (API + unit tests with in-memory fakes)
 ```
 
-See `docs/IMPLEMENTATION.md` for the full design, `docs/ARCHITECTURE.md` for
-the layered architecture and `docs/CHECKLIST.md` for progress.
+See `docs/TASK.md` for the original assessment, `docs/IMPLEMENTATION.md` for
+the full design, `docs/ARCHITECTURE.md` for the layered architecture and
+`docs/CHECKLIST.md` for progress.
